@@ -1,0 +1,43 @@
+{
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "description": "Open-source command center for coordinating many AI agents from one screen.",
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.6.0",
+    "vite": "^7.0.0",
+    "vitest": "^3.2.7"
+  },
+  "license": "MIT",
+  "name": "setorg-muse",
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "author": "SETORG",
+  "homepage": "https://github.com/yiaw/setorg-muse",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yiaw/setorg-muse.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yiaw/setorg-muse/issues"
+  },
+  "keywords": [
+    "ai-agents",
+    "agent-dashboard",
+    "multi-agent",
+    "open-source",
+    "setorg"
+  ]
+}
