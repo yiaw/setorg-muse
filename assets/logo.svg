@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Logo SETORG Muse">
+  <rect width="256" height="256" rx="56" fill="#0b0c0b"/>
+  <path d="M84 196h34l-10-26c-22-8-36-28-36-52 0-32 25-56 56-56s56 24 56 56c0 24-14 44-36 52l-10 26h34" fill="none" stroke="#35d07f" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="92" cy="224" r="7" fill="#f2ede4"/>
+  <circle cx="128" cy="224" r="7" fill="#35d07f"/>
+  <circle cx="164" cy="224" r="7" fill="#f2ede4"/>
+</svg>
