@@ -16,6 +16,17 @@ Open-source command center for coordinating many AI agents from one screen: agen
 
 Running one agent is easy. Running a team of agents means answering, at a glance: who is alive, who is busy, what was sent, what came back, and where work is stuck. SETORG Muse is the dashboard for that job.
 
+## Connect your own backend
+
+A zero-dependency example backend implementing the HTTP adapter contract lives in [`examples/backend/`](examples/backend/README.md):
+
+```bash
+node examples/backend/server.mjs
+VITE_AGENT_API_URL=http://localhost:8787 npm run dev
+```
+
+Copy it, replace `handleTask()` with your agent runner, and add your own auth before exposing it beyond localhost.
+
 ## Features
 
 - Agent roster with search and status (ready, busy, offline). Agents carry human names: type your own, or leave it empty and a provided name is assigned automatically.
